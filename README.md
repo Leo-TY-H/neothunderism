@@ -1,6 +1,6 @@
 # neothunderism algorithms
 
-War Thunder's flight and missile mechanics in Python: the calculations behind [neothunderism](https://neothunderism.pages.dev). Published for reading; it does not run on its own. Addresses in comments refer to the game's `aces.exe`.
+War Thunder's flight and missile mechanics, as calculated by [neothunderism](https://neothunderism.pages.dev). The site runs compiled Cython and C++ versions; these are the readable Python originals they were ported from. The compiled chart solver has some extra search steps that are not here. Published for reading; it does not run on its own. Addresses in comments refer to the game's `aces.exe`.
 
 | Folder | Mechanics |
 |---|---|
