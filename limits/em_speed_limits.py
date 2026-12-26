@@ -81,7 +81,7 @@ def speed_limits(fm,config):
             deployment.append(flaps['deployment_ias_kmh']/factor)
         if flaps['deployment_mach'] is not None:
             deployment.append(flaps['deployment_mach']*speed_of_sound(config['altitude_m'])*3.6)
-    # S8: the game's own inputs (aces.exe traced 2026-10-19): wing VNE, flap damage and automatic flap retraction by IAS
+    # The game's own inputs: wing VNE, flap damage and automatic flap retraction by IAS
     # read the forward IAS (body-forward airspeed x sqrt(density ratio)); MNE, automatic flap retraction by Mach and the
     # sweep schedule read the Mach of the total airspeed. A Mach limit is a vertical chart edge (exact in TAS); a
     # forward-IAS limit is judged on each state's own forward IAS, so above its zero-alpha speed a turn at higher alpha

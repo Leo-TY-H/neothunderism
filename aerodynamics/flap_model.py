@@ -3,7 +3,7 @@
 The chart holds an actual extension, rather than a lever request that retracts
 with speed. Its domain ends when that extension can no longer be maintained.
 
-S8 (aces.exe traced 2026-10-19; WT_FLAP_LOCK=0 restores the earlier model): the
+The
 flap actuator target is min(mechanism bounds, flapsLimByIas, flapsLimByMach).
 The bounds collapse to zero above AvailableControls.flapsLimits.mechLockIas
 (forward IAS, km/h) or mechLockMachNumber (total Mach), and to
